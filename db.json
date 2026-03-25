@@ -1,0 +1,61 @@
+{
+  "users": [
+    {
+      "name": "yhojan",
+      "email": "yhojan@gmail.com",
+      "password": "123",
+      "id": "YQgg51AUGto"
+    },
+    {
+      "name": "sebas",
+      "email": "sebas@gmail.com",
+      "password": "123",
+      "id": "r61dHV3dOTw"
+    },
+    {
+      "name": "john",
+      "email": "john@gmail.com",
+      "password": "123",
+      "id": "tHZ1wNkiqvA"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Tarea ingles",
+      "description": "",
+      "dueDate": "2004-04-15",
+      "reminder": false,
+      "completed": true,
+      "userId": "yhojan@gmail.com",
+      "id": "KPwwQEkEhRY"
+    },
+    {
+      "title": "Node",
+      "description": "",
+      "dueDate": "2026-08-21",
+      "reminder": false,
+      "completed": false,
+      "userId": "sebas@gmail.com",
+      "id": "-j-eKmhb1ts"
+    },
+    {
+      "title": "hola",
+      "description": "",
+      "dueDate": "3431-02-03",
+      "reminder": false,
+      "completed": true,
+      "userId": "yhojan@gmail.com",
+      "id": "4yGTaLmowhw"
+    },
+    {
+      "title": "Tarea Tavo",
+      "description": "",
+      "dueDate": "24333-03-12",
+      "reminder": false,
+      "completed": true,
+      "userId": "yhojan@gmail.com",
+      "id": "hiLBLTn02iI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
